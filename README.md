@@ -43,13 +43,13 @@ Your sections are picked in a short interview and named the way you talk about y
 **Easiest:** paste this into any AI agent that can read the web or files:
 
 ```text
-Read https://github.com/YOUR-GITHUB-USERNAME/ai-second-brain/blob/main/INSTALLER.md in full. It's a setup guide written for you. Follow it exactly, starting with the short interview.
+Read https://github.com/michaelddavidson/ai-second-brain/blob/main/INSTALLER.md in full. It's a setup guide written for you. Follow it exactly, starting with the short interview.
 ```
 
 **Or by hand:**
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/ai-second-brain.git
+git clone https://github.com/michaelddavidson/ai-second-brain.git
 cd ai-second-brain
 ```
 
